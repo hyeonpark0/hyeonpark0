@@ -30,7 +30,8 @@
     </td>
     <td>
       <b><a href="https://github.com/hyeonpark0/Dari-SSH">Dari SSH</a></b> — SSH terminals and remote file editing in VS Code, <b>with nothing to install on the server</b>.<br>
-      SSH terminals with command suggestions · remote files over SFTP / FTP · jump hosts and port forwarding · server tools (status, services, Docker, logs…) · AI agents through a local MCP server, only on the hosts you allow<br><br>
+      SSH terminals with command suggestions · remote files over SFTP / FTP · jump hosts and port forwarding · server tools (status, services, Docker, logs…) · AI agents through a local MCP server, only on the hosts you allow<br>
+      <i>"Dari" (다리) means "bridge" in Korean — a bridge from VS Code to your servers.</i><br><br>
       <a href="https://marketplace.visualstudio.com/items?itemName=kopensource.dari-ssh"><img src="https://img.shields.io/visual-studio-marketplace/v/kopensource.dari-ssh?label=VS%20Code%20Marketplace&color=0047A0" alt="VS Code Marketplace"></a>
       <a href="https://github.com/hyeonpark0/Dari-SSH/stargazers"><img src="https://img.shields.io/github/stars/hyeonpark0/Dari-SSH?color=CD2E3A" alt="GitHub stars"></a>
       <img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="MIT license">
@@ -122,5 +123,6 @@ A ⭐ on a repository or a bug report with clear steps helps just as much. Thank
 **개발한 오픈소스**
 
 - **[Dari SSH](https://github.com/hyeonpark0/Dari-SSH)** — 서버에 아무것도 설치하지 않고 VS Code 안에서 쓰는 SSH 터미널·원격 파일 편집 도구 ([VS Code 마켓플레이스](https://marketplace.visualstudio.com/items?itemName=kopensource.dari-ssh))
+  ("Dari" 는 한국어 "다리" — VS Code 와 서버를 잇는 다리라는 뜻입니다)
 
 도움이 됐다면 [GitHub Sponsors](https://github.com/sponsors/hyeonpark0) 로 응원해 주세요. 감사합니다! 🙏
